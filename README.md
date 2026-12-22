@@ -2,7 +2,6 @@
    
    Nama Kelompok:
    1. [Ratmawati] - [6304240074]
-   2. [Milda Wahyu Utami] - [6304240059]
 
    Kelas: [Rekayasa Perangkat Lunak - 5C]
    Aplikasi Latihan: OWASP Juice Shop
