@@ -1,7 +1,9 @@
    Praktikum Keamanan Perangkat Lunak - Pertemuan 1
    
    NAMA : RATMAWATI
+   
    NIM  : 6304240074
+   
    Kelas: D4 Rekayasa Perangkat Lunak - 5C
    
    Aplikasi Latihan: OWASP Juice Shop
